@@ -15,7 +15,7 @@ Most large recommendation systems work in two steps. A fast **retrieval** model 
 pip install -r requirements.txt
 python train.py --smoke                    # ~1 min on CPU (ml-latest-small)
 python train.py --dataset 1m --epochs 8    # MovieLens-1M, a few minutes on CPU
-python train.py --dataset 25m --epochs 8   # MovieLens-25M, GPU recommended
+python train.py --dataset 25m --epochs 8   # MovieLens-25M (162k users), GPU recommended; not run yet
 pytest -q
 ```
 
